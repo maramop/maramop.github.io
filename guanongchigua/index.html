@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瓜农吃瓜网_新鲜瓜果产地直供_瓜田资讯与选购指南</title>
+<meta name="description" content="瓜农吃瓜网是面向瓜果种植户与吃瓜爱好者的内容平台，提供产地直供瓜果、瓜田资讯、挑选保存技巧与种植经验分享。">
+<meta name="keywords" content="瓜农吃瓜网,瓜果产地直供,西瓜挑选,哈密瓜种植,瓜田资讯">
+<meta name="author" content="瓜农吃瓜网">
+<meta name="theme-color" content="#1f6f54">
+<link rel="canonical" href="https://www.guanongchigua.example/">
+<meta property="og:title" content="瓜农吃瓜网_新鲜瓜果产地直供_瓜田资讯与选购指南">
+<meta property="og:description" content="瓜农吃瓜网提供产地直供瓜果、瓜田资讯、挑选保存技巧与种植经验分享。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "瓜农吃瓜网",
+  "url": "https://www.guanongchigua.example/",
+  "description": "面向瓜果种植户与吃瓜爱好者的内容平台，提供产地直供瓜果、瓜田资讯、挑选保存技巧与种植经验。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "瓜农吃瓜网",
+    "url": "https://www.guanongchigua.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.guanongchigua.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --green:#1f6f54;
+  --green-dark:#14493a;
+  --green-light:#e6f4ee;
+  --red:#e2553f;
+  --red-soft:#fdecea;
+  --ink:#1b2420;
+  --ink-soft:#4a5751;
+  --line:#d6e2db;
+  --bg:#f5f9f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,73,58,.09);
+  --shadow-hover:0 14px 34px rgba(20,73,58,.17);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--green-dark);text-decoration:none;}
+a:hover{color:var(--red);}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h2{font-size:1.55rem;letter-spacing:.5px;}
+h3{font-size:1.12rem;}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1.2rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:1px;
+  color:var(--green-dark);display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo::before{
+  content:"";width:.78rem;height:.78rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#4fbf8f,#1f6f54 70%);
+  box-shadow:0 0 0 3px var(--green-light);
+}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--green-light);border:1px solid var(--line);
+  color:var(--green-dark);font-size:1.4rem;
+  width:2.6rem;height:2.4rem;border-radius:10px;cursor:pointer;
+  transition:background .2s;
+}
+.nav-toggle:hover{background:#d3ece1;}
+.main-nav{
+  display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;
+}
+.main-nav a{
+  padding:.4rem .72rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);
+  transition:color .2s,background .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--green-light);color:var(--green-dark);}
+.main-nav a.active{color:var(--green-dark);font-weight:700;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 130% at 88% 0%,#cdeade 0%,rgba(205,234,222,0) 60%),
+    linear-gradient(160deg,#f0faf5 0%,#ffffff 60%,#f5f9f7 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,6vw,4.4rem) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:var(--red-soft);color:#b33520;
+  font-size:.8rem;font-weight:700;letter-spacing:1.2px;
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.9rem);color:var(--green-dark);}
+.hero .lead{font-size:1.03rem;color:var(--ink-soft);max-width:38em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0 1rem;}
+.btn{
+  display:inline-block;padding:.66rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 6px 18px rgba(31,111,84,.28);}
+.btn-primary:hover{background:var(--green-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--green-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--green);color:var(--green-dark);transform:translateY(-2px);}
+.hero-meta{display:flex;gap:1.6rem;flex-wrap:wrap;font-size:.86rem;color:var(--ink-soft);}
+.hero-meta strong{display:block;font-size:1.25rem;color:var(--green-dark);font-weight:800;}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:#e8f5ef;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease;}
+.hero-visual:hover img{transform:scale(1.04);}
+
+/* Sections */
+section.block{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head h2{color:var(--green-dark);}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+
+/* Filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.5rem;
+}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.2rem .35rem .2rem .9rem;
+  box-shadow:0 2px 10px rgba(20,73,58,.05);
+}
+.search-box input{
+  border:0;outline:0;flex:1;font:inherit;font-size:.93rem;background:transparent;color:var(--ink);
+  padding:.42rem .3rem;min-width:0;
+}
+.search-box button{
+  border:0;background:var(--green);color:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--green-dark);}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .9rem;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.tag:hover{border-color:var(--green);color:var(--green-dark);}
+.tag[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff;font-weight:700;}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem 1rem;margin-bottom:1.2rem;
+}
+.empty-tip.show{display:block;}
+
+/* Card grid */
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfe0d2;}
+.card-img{overflow:hidden;background:#eef7f2;}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4rem;color:var(--green-dark);font-size:1.06rem;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.24rem .7rem;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--red);color:var(--red);}
+.mini-btn.liked{background:var(--red-soft);border-color:#f3b8ac;color:#b33520;font-weight:700;}
+.mini-btn.saved{background:var(--green-light);border-color:#a7d8c3;color:var(--green-dark);font-weight:700;}
+.badge{
+  font-size:.74rem;font-weight:700;padding:.16rem .56rem;border-radius:6px;
+  background:var(--green-light);color:var(--green-dark);
+}
+
+/* News list */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.2rem;transition:box-shadow .25s,border-color .25s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#bfe0d2;}
+.news-item .date{font-size:.78rem;color:#8a9a92;letter-spacing:.5px;}
+.news-item h3{font-size:1.02rem;margin:.25rem 0 .35rem;}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* Tips columns */
+.tips{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;
+}
+.tip{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--green);
+  border-radius:10px;padding:1rem 1.1rem;transition:transform .22s;
+}
+.tip:hover{transform:translateY(-4px);}
+.tip h3{font-size:1rem;color:var(--green-dark);margin-bottom:.35rem;}
+.tip p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:60rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  font:inherit;font-weight:700;color:var(--green-dark);
+  padding:.9rem 1.1rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--green-light);}
+.faq-q .arrow{transition:transform .25s;color:var(--green);font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.1rem;
+}
+.faq-item.open .faq-a{max-height:20rem;}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);padding:.2rem 0 1rem;margin:0;}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--green-dark),var(--green));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin-bottom:.4rem;}
+.cta p{color:rgba(255,255,255,.88);margin:0;max-width:34rem;}
+.cta .btn-primary{background:#fff;color:var(--green-dark);box-shadow:none;}
+.cta .btn-primary:hover{background:#eaf6f0;color:var(--green-dark);}
+
+/* Footer */
+.site-footer{
+  background:#14312a;color:#c6d8ce;padding:2.6rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{font-size:.87rem;color:#a9c1b5;}
+.site-footer li{margin-bottom:.42rem;}
+.site-footer a{color:#a9c1b5;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8aa89a;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);
+  background:#14312a;color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--green-dark);font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .28s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--green);color:#fff;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-visual{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.4rem 0;display:none;
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.72rem 5vw;border-radius:0;font-size:.96rem;}
+  .header-inner{position:relative;}
+  .hero h1{font-size:1.7rem;}
+  .hero-meta{gap:1.1rem;}
+  .section-head h2{font-size:1.35rem;}
+  .cta{flex-direction:column;align-items:flex-start;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 auto;text-align:center;}
+  .toolbar{gap:.5rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="瓜农吃瓜网 首页">瓜农吃瓜网</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#pick">瓜果精选</a>
+      <a href="#news">瓜田资讯</a>
+      <a href="#tips">种植技巧</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">入驻合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">产地直供 · 田间到餐桌</span>
+        <h1>瓜农吃瓜网，把好瓜和好经验一起送到你手上</h1>
+        <p class="lead">瓜农吃瓜网聚焦西瓜、哈密瓜、甜瓜等时令瓜果，汇集产地直供信息、成熟度判断方法、仓储保鲜要点与种植户一线经验。无论你是想挑一只熟得刚好的西瓜，还是想了解瓜田里的真实行情，这里都有一份看得懂、用得上的参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pick">查看当季瓜果</a>
+          <a class="btn btn-ghost" href="#tips">读种植技巧</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>36个</strong>合作产区</div>
+          <div><strong>128篇</strong>瓜田实录</div>
+          <div><strong>每周</strong>更新行情</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=900&q=70" alt="瓜农吃瓜网展示的刚切开的新鲜西瓜，果肉鲜红籽粒分明" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- Pick -->
+  <section class="block" id="pick">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>瓜果精选：按品类看当季好瓜</h2>
+        <p>瓜农吃瓜网整理了当前产地上架的主要瓜果品类，标注甜度区间、适口期与常见规格。支持关键词搜索与标签筛选，帮助你快速定位想了解的那一款瓜。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索瓜果名称、产地或特点，如 8424、哈密瓜" aria-label="搜索瓜果">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="按品类筛选">
+          <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="西瓜" aria-pressed="false">西瓜</button>
+          <button class="tag" data-tag="哈密瓜" aria-pressed="false">哈密瓜</button>
+          <button class="tag" data-tag="甜瓜" aria-pressed="false">甜瓜</button>
+        </div>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的瓜果，换个关键词或切换标签试试。</div>
+
+      <div class="cards" id="cardsGrid">
+
+        <article class="card" data-tag="西瓜" data-key="8424 西瓜 大棚 南汇 沙瓤">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1563114773-84221bd62daa?auto=format&fit=crop&w=700&q=70" alt="瓜农吃瓜网推荐的8424西瓜，瓜皮青绿条纹清晰" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="badge">西瓜 · 大棚</span>
+            <h3>8424 沙瓤西瓜</h3>
+            <p>果皮薄、瓤沙汁足，中心甜度普遍在11度以上。适合现切现吃，运输环节建议当日完成。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button">👍 有用 <span class="count">42</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="哈密瓜" data-key="哈密瓜 西州蜜 网纹 甜度">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1571575173700-afb9492e6a50?auto=format&fit=crop&w=700&q=70" alt="瓜农吃瓜网展示的哈密瓜网纹果皮，香气浓郁" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="badge">哈密瓜 · 露地</span>
+            <h3>西州蜜网纹哈密瓜</h3>
+            <p>果面网纹细密立体，成熟后瓜心呈橘红色，入口清甜带微脆。常温放置两日风味更稳。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button">👍 有用 <span class="count">37</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="甜瓜" data-key="甜瓜 玉菇 白皮 香瓜 果肉">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=700&q=70" alt="瓜农吃瓜网展示的白皮甜瓜，果形圆整表皮光滑" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="badge">甜瓜 · 设施</span>
+            <h3>玉菇白皮甜瓜</h3>
+            <p>乳白果皮、果肉细腻，成熟时有明显瓜香。冷藏后口感接近冰淇淋，适合家庭分食。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button">👍 有用 <span class="count">28</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="西瓜" data-key="西瓜 小果 吊挂 精品 麒麟">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1509587584298-0f3b3a3a1797?auto=format&fit=crop&w=700&q=70" alt="瓜农吃瓜网展示的吊挂栽培小果西瓜，瓜形匀称" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="badge">西瓜 · 吊挂</span>
+            <h3>吊挂精品小果西瓜</h3>
+            <p>单果控制在三到五斤，皮薄瓤紧。吊蔓栽培光照均匀，甜度分布更平均。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button">👍 有用 <span class="count">19</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="block" id="news" style="background:linear-gradient(180deg,#ffffff,#f5f9f7);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>瓜田资讯：行情、产区与节气提醒</h2>
+        <p>瓜农吃瓜网以周为单位整理产区动态，从育苗棚温到销售节奏，尽量用种瓜人能听懂的话讲清楚。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="date">2026-12-18</span>
+          <h3>冬茬瓜苗定植窗口开启，棚温管理成关键</h3>
+          <p>多个设施产区陆续进入冬茬定植期。瓜农吃瓜网提醒，缓苗期棚温宜稳定在夜间十二度以上，地温不足时先提温再浇定根水，可明显降低僵苗比例。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">2026-12-11</span>
+          <h3>节前瓜果备货启动，中小果型更受青睐</h3>
+          <p>临近年末，商超与社区渠道对中小果型瓜果的需求上升。多位产区负责人反馈，三到五斤规格的西瓜与单瓜两斤左右的甜瓜走货更快，礼盒装对果形整齐度要求更高。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">2026-12-04</span>
+          <h3>瓜农经验谈：如何用一个拍击声判断成熟度</h3>
+          <p>成熟西瓜拍击时声音偏浑厚、回弹感弱；过生的瓜声音清脆发空。老瓜农建议结合瓜蒂弯曲度、瓜脐凹陷程度综合判断，单一指标容易误判。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">2026-11-27</span>
+          <h3>储藏保鲜提示：分温区存放更稳妥</h3>
+          <p>西瓜与甜瓜对温度敏感度不同，切成两半的瓜需包膜冷藏并在一天内食用；完整哈密瓜可常温阴凉处短时放置，风味更趋稳定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tips -->
+  <section class="block" id="tips">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>种植技巧：从瓜田到餐桌的关键细节</h2>
+        <p>围绕育苗、授粉、控水与采收四个环节，瓜农吃瓜网把产区里反复验证过的做法做了归纳，方便对照执行。</p>
+      </div>
+      <div class="tips">
+        <div class="tip">
+          <h3>育苗期控湿</h3>
+          <p>苗床湿度偏大容易徒长，建议采用小水勤浇、叶面见干；嫁接苗愈合期注意通风循序渐进，避免一次揭膜过猛。</p>
+        </div>
+        <div class="tip">
+          <h3>授粉与留果</h3>
+          <p>人工授粉宜选上午气温回升后操作，坐果后按“一藤一瓜”疏果，优先保留瓜形圆整、瓜柄粗壮的果实。</p>
+        </div>
+        <div class="tip">
+          <h3>膨瓜期供水平衡</h3>
+          <p>膨瓜期需水集中但忌大水漫灌，滴灌少量多次更稳；临近成熟适当控水，可提高糖分积累，也能减少裂瓜。</p>
+        </div>
+        <div class="tip">
+          <h3>适期采收</h3>
+          <p>按品种熟期结合瓜蒂变化判断，早采甜度不足、晚采货架期缩短。长途运输可提前半级采收，留出后熟余量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>以下问题来自瓜农吃瓜网读者的高频提问，点击即可展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">西瓜买回家能放多久？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>未切开的西瓜在阴凉通风处可放置两到四天，切开后需包膜冷藏并尽量在二十四小时内吃完。切开瓜果与畜禽熟食分开存放，避免串味与交叉污染。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎么从外观判断哈密瓜熟没熟？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>看网纹是否细密清晰、瓜脐部位是否微凹、瓜柄是否略有干缩，再配合闻香与轻按果面弹性判断。瓜身过重而香气不足通常说明尚未充分成熟。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">瓜农吃瓜网的内容适合谁看？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>一方面面向中小种植户与家庭菜园爱好者，提供育苗、水肥与采收经验；另一方面面向普通消费者，讲解挑选、保存与食用注意事项，两类读者可按栏目各有侧重。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿或合作需要准备什么材料？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可先通过页脚邮箱提交产区名称、品类与可公开的样品信息，或围绕田间实操经验写一段三百字左右的说明，编辑会在三个工作日内回复是否纳入后续整理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的瓜田经验写进瓜农吃瓜网</h2>
+          <p>无论是一次控水试验、一套采收标准，还是一段产区见闻，只要真实可用，我们都愿意整理成文，让更多种瓜人和吃瓜人看到。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="mailto:editor@guanongchigua.example">提交投稿</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5);">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>瓜农吃瓜网</h3>
+        <p>瓜农吃瓜网是一家面向瓜果种植与消费两端的内容平台，持续记录产区一线经验，整理可操作的挑选、保存与种植方法。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#pick">瓜果精选</a></li>
+          <li><a href="#news">瓜田资讯</a></li>
+          <li><a href="#tips">种植技巧</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>邮箱：editor@guanongchigua.example</li>
+          <li>更新频率：每周三、周日</li>
+          <li>内容方向：瓜果认知与产区经验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 瓜农吃瓜网 保留所有权利</span>
+      <span>本站内容为瓜果种植与选购参考信息</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardsGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagGroup .tag'));
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = !kw || key.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选瓜果');
+  });
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给朋友吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，去分享给朋友吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    var links = document.querySelectorAll('.main-nav a');
+    var pos = window.scrollY + 140;
+    links.forEach(function(a){
+      var id = a.getAttribute('href');
+      if(id.length > 1){
+        var sec = document.querySelector(id);
+        if(sec){
+          var top = sec.offsetTop, bottom = top + sec.offsetHeight;
+          a.classList.toggle('active', pos >= top && pos < bottom);
+        }
+      }
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
